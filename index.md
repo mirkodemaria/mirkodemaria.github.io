@@ -24,7 +24,7 @@ During the 2026/27 academic year, I will visit Columbia University (hosted by An
 <p class="paper-title"><a href="/papers/shared_directors_latest_draft.pdf">• Interlocking Directorates and Innovation</a></p>
 <div class="paper-actions" data-paper-actions>
   <div class="paper-action-buttons" role="group" aria-label="Paper details">
-    <span class="paper-action-separator" aria-hidden="true">[</span><button id="abstract-interlocking-button" type="button" class="paper-action-button" aria-expanded="false" aria-controls="abstract-interlocking">Abstract</button><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><button id="bibtex-interlocking-button" type="button" class="paper-action-button" aria-expanded="false" aria-controls="bibtex-interlocking">BibTeX</button><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><a class="paper-action-button" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6693818" target="_blank" rel="noopener noreferrer">SSRN</a><span class="paper-action-separator" aria-hidden="true">]</span>
+    <span class="paper-action-separator" aria-hidden="true">[</span><button id="abstract-interlocking-button" type="button" class="paper-action-button" aria-expanded="false" aria-controls="abstract-interlocking">Abstract</button><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><button id="bibtex-interlocking-button" type="button" class="paper-action-button" aria-expanded="false" aria-controls="bibtex-interlocking">BibTeX</button><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><a class="paper-action-button" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6693818" target="_blank" rel="noopener noreferrer">SSRN</a><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><a class="paper-action-button" href="/interlocks/" target="_blank" rel="noopener">Digital Version</a><span class="paper-action-separator" aria-hidden="true">&nbsp;|&nbsp;</span><button id="pangram-interlocking-button" type="button" class="paper-action-button" aria-expanded="false" aria-controls="pangram-interlocking">Pangram</button><span class="paper-action-separator" aria-hidden="true">]</span>
   </div>
 
   <div id="abstract-interlocking" class="paper-action-panel abstract-panel" aria-labelledby="abstract-interlocking-button" hidden>
@@ -42,6 +42,11 @@ During the 2026/27 academic year, I will visit Columbia University (hosted by An
   note   = {Working paper},
   url    = {https://ssrn.com/abstract=6693818}
 }</pre>
+  </div>
+
+  <div id="pangram-interlocking" class="paper-action-panel pangram-panel" aria-labelledby="pangram-interlocking-button" hidden>
+    <img src="/assets/img/pangram-interlocking.png" width="624" height="218" loading="lazy" alt="Pangram AI-detection result for the December 2, 2026 draft: Mostly Human, 97% human-written, 3% AI, 23,320 words scanned, Pangram 4.1.">
+    <p class="pangram-note">Pangram 4.1 scan of the December 2, 2026 draft.</p>
   </div>
 </div>
 <p class="paper-meta">Presentations: Imperial College London, 2025 EARIE Summer School (Valencia, Spain), CMA-Durham Workshop on Productivity, Business Dynamism and Market Power (Durham, England, UK), 2025 European Winter Meeting of the Econometric Society (Nicosia, Cyprus), 2025 CEPR Paris Symposium (Paris, France)‡, 2026 North American Summer Meeting of the Econometric Society (Atlanta, Georgia, USA), 2026 Annual Conference of the Royal Economic Society (Newcastle, England, UK), 2026 EARIE (Mannheim, Germany), 2026 AEA/ASSA Conference (Washington, DC, USA)*‡</p>
